@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Bulk Edit &amp; Find/Replace for Jira</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Bulk Edit &amp; Find/Replace for Jira</a>
+        <div class="nav-links">
+          <a href="index.html">Overview</a>
+          <a href="docs.html">Documentation</a>
+          <a class="active" href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms (EULA)</a>
+          <a href="support.html">Support</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="lead">Effective Date: December 12, 2026 · Provider: [YOUR LEGAL NAME]</p>
+
+      <div class="notice">
+        <strong>Deployment Note:</strong> Before submitting to Atlassian Marketplace, replace
+        <code>[YOUR LEGAL NAME]</code> and <code>[YOUR SUPPORT EMAIL]</code> below with your
+        verified partner details.
+      </div>
+
+      <h2>1. Zero External Data Transmission ("Runs on Atlassian")</h2>
+      <p>
+        Bulk Edit &amp; Find/Replace for Jira is built 100% on the <strong>Atlassian Forge</strong>
+        platform and contains no external network egress permissions. Your Jira issues, summaries,
+        descriptions, comments, labels, and custom fields are processed solely inside Atlassian
+        Cloud infrastructure and are never transmitted to or stored on vendor-managed servers.
+      </p>
+
+      <h2>2. Data Accessed &amp; Stored</h2>
+      <ul>
+        <li>
+          <strong>Atlassian Jira Work Data (<code>read:jira-work</code>, <code>write:jira-work</code>):</strong>
+          Read during user-initiated JQL dry-run previews and updated only when a licensed user
+          explicitly triggers a bulk edit or undo job.
+        </li>
+        <li>
+          <strong>Tenant-Isolated Forge Storage (<code>storage:app</code>):</strong> Stores recent
+          job metadata (last 20 jobs) and pre-edit field/comment snapshots inside Atlassian-managed
+          Forge Key-Value Storage (<code>@forge/kvs</code>) to support the One-Click Undo feature.
+        </li>
+        <li>
+          <strong>No Third-Party Analytics or Trackers:</strong> We do not embed third-party
+          analytics scripts, advertising trackers, or external error-monitoring beacons.
+        </li>
+      </ul>
+
+      <h2>3. Data Residency &amp; Retention</h2>
+      <p>
+        Because the app executes and stores state entirely within Atlassian Forge, it inherits the
+        data residency and security controls of your Atlassian Cloud site. Uninstalling the app from
+        your Jira site disables access to app storage; Atlassian purges Forge app storage according
+        to Atlassian Cloud lifecycle policies.
+      </p>
+
+      <h2>4. GDPR &amp; Data Erasure Requests</h2>
+      <p>
+        To request assistance, data inquiries, or deletion support, contact
+        <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a>.
+      </p>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 [YOUR LEGAL NAME]</span> ·
+      <a href="index.html">Overview</a>
+      <a href="docs.html">Docs</a>
+      <a href="terms.html">EULA</a>
+      <a href="support.html">Support</a>
+    </footer>
+  </body>
+</html>

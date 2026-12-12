@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Documentation — Bulk Edit &amp; Find/Replace for Jira</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Bulk Edit &amp; Find/Replace for Jira</a>
+        <div class="nav-links">
+          <a href="index.html">Overview</a>
+          <a class="active" href="docs.html">Documentation</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms (EULA)</a>
+          <a href="support.html">Support</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <h1>User &amp; Admin Documentation</h1>
+      <p class="lead">Everything you need to run safe bulk text and label edits in Jira Cloud.</p>
+
+      <h2>1. Opening the App</h2>
+      <ul>
+        <li>
+          <strong>Global Page:</strong> Open <em>Apps &rarr; Bulk Edit &amp; Find/Replace</em> in the
+          top Jira navigation bar to query across any permitted projects.
+        </li>
+        <li>
+          <strong>Project Page:</strong> Open any Jira project sidebar &rarr;
+          <em>Bulk Edit &amp; Find/Replace</em>. The JQL input automatically pre-fills with that
+          project key.
+        </li>
+      </ul>
+
+      <h2>2. Supported Targets &amp; Modes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Target</th>
+            <th>Supported Operations</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Summary</td>
+            <td>Find &amp; Replace, Prepend, Append</td>
+            <td>Supports regex capture groups (<code>$1</code>, <code>$2</code>), case sensitivity, whole word.</td>
+          </tr>
+          <tr>
+            <td>Description (ADF-safe)</td>
+            <td>Find &amp; Replace, Prepend, Append</td>
+            <td>Preserves bold, italic, links, tables, mentions, and optionally skips code blocks.</td>
+          </tr>
+          <tr>
+            <td>Comments (ADF-safe)</td>
+            <td>Find &amp; Replace, Prepend, Append</td>
+            <td>Walks all comments on matching issues while preserving ADF formatting.</td>
+          </tr>
+          <tr>
+            <td>Labels</td>
+            <td>Add, Remove, Rename (Find &amp; Replace)</td>
+            <td>Automatically deduplicates labels and converts spaces on rename to hyphens.</td>
+          </tr>
+          <tr>
+            <td>Text Custom Fields</td>
+            <td>Find &amp; Replace, Prepend, Append</td>
+            <td>Automatically discovers single-line and paragraph text custom fields visible to you.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Mandatory Dry-Run &amp; Permissions</h2>
+      <p>
+        Before applying any changes, click <strong>Preview Changes (Dry Run)</strong>. The app
+        evaluates Jira <code>EDIT_ISSUES</code> permissions for your user account on every issue
+        returned by your JQL query. Issues you cannot edit are automatically skipped and reported in
+        the Dry-Run summary.
+      </p>
+
+      <h2>4. One-Click Undo</h2>
+      <p>
+        Before mutating each issue or comment, the background queue worker saves the exact prior
+        field value or ADF document into tenant-isolated Atlassian Forge Key-Value Storage
+        (<code>@forge/kvs</code>). Open the <strong>Job History &amp; Undo</strong> tab and click
+        <strong>Undo Changes</strong> on any job to restore the prior state.
+      </p>
+
+      <h2>5. Regex Tips &amp; Safety Guardrails</h2>
+      <ul>
+        <li>
+          Example: Find <code>https://old\.example\.com/(\S+)</code> and replace with
+          <code>https://new.example.com/$1</code>.
+        </li>
+        <li>
+          To protect Jira performance, patterns are capped at 250 characters and nested quantifiers
+          such as <code>(a+)+</code> are rejected automatically.
+        </li>
+      </ul>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 [YOUR LEGAL NAME]</span> ·
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">EULA</a>
+      <a href="support.html">Support</a>
+    </footer>
+  </body>
+</html>

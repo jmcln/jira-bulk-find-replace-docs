@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support — Bulk Edit &amp; Find/Replace for Jira</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Bulk Edit &amp; Find/Replace for Jira</a>
+        <div class="nav-links">
+          <a href="index.html">Overview</a>
+          <a href="docs.html">Documentation</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms (EULA)</a>
+          <a class="active" href="support.html">Support</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Support</h1>
+      <p class="lead">Direct support for Jira Cloud administrators and users.</p>
+
+      <div class="card">
+        <h3>Contact Channels</h3>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a>
+        </p>
+        <p>
+          <strong>Issue Tracker:</strong>
+          <a href="https://github.com/jmcln/jira-bulk-find-replace-docs/issues">github.com/jmcln/jira-bulk-find-replace-docs/issues</a>
+        </p>
+        <p>
+          <strong>Target Response Time:</strong> Within 1–2 business days (Monday–Friday).
+        </p>
+      </div>
+
+      <h2>Information to Include When Reporting an Issue</h2>
+      <ul>
+        <li>Jira Cloud site size tier and whether you launched from Global Page or Project Page.</li>
+        <li>Target field (Summary, Description, Comments, Labels, or Custom Field) and mode used.</li>
+        <li>The Job Status message or any per-issue error displayed in the Job Progress banner.</li>
+        <li><em>Please do not send confidential ticket text or credentials in support emails.</em></li>
+      </ul>
+
+      <h2>Quick Troubleshooting</h2>
+      <ul>
+        <li>
+          <strong>"Skipped without EDIT_ISSUES permission":</strong> Dry-run and execution enforce
+          your personal Jira permissions. Ask a Jira project admin for Edit Issues permission on
+          those projects.
+        </li>
+        <li>
+          <strong>"Unsafe regex rejected":</strong> Avoid nested quantifiers like
+          <code>(a+)+</code>; simplify your pattern or uncheck <em>Use Regex</em> for literal text.
+        </li>
+      </ul>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 [YOUR LEGAL NAME]</span> ·
+      <a href="index.html">Overview</a>
+      <a href="docs.html">Docs</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">EULA</a>
+    </footer>
+  </body>
+</html>
