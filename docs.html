@@ -87,12 +87,13 @@
         the Dry-Run summary.
       </p>
 
-      <h2>4. One-Click Undo</h2>
+      <h2>4. One-Click Undo (24-Hour Rollback Window)</h2>
       <p>
         Before mutating each issue or comment, the background queue worker saves the exact prior
         field value or ADF document into tenant-isolated Atlassian Forge Key-Value Storage
         (<code>@forge/kvs</code>). Open the <strong>Job History &amp; Undo</strong> tab and click
-        <strong>Undo Changes</strong> on any job to restore the prior state.
+        <strong>Undo Changes</strong> on any job within 24 hours to restore the prior state. To
+        minimize data retention, undo snapshots automatically expire and are purged after 24 hours.
       </p>
 
       <h2>5. Regex Tips &amp; Safety Guardrails</h2>

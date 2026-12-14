@@ -44,9 +44,15 @@
           explicitly triggers a bulk edit or undo job.
         </li>
         <li>
-          <strong>Tenant-Isolated Forge Storage (<code>storage:app</code>):</strong> Stores recent
-          job metadata (last 20 jobs) and pre-edit field/comment snapshots inside Atlassian-managed
-          Forge Key-Value Storage (<code>@forge/kvs</code>) to support the One-Click Undo feature.
+          <strong>Zero User Profile / AccountID Storage:</strong> We do not store Atlassian
+          <code>accountId</code>s, user names, email addresses, or user profiles.
+        </li>
+        <li>
+          <strong>Transient Tenant-Isolated Forge Storage (<code>storage:app</code>):</strong>
+          Stores recent job metadata (last 20 jobs without user identifiers) and temporary pre-edit
+          field/comment rollback snapshots inside Atlassian-managed Forge Key-Value Storage
+          (<code>@forge/kvs</code>) solely to support the One-Click Undo feature. Undo snapshots
+          automatically expire and are purged after <strong>24 hours</strong>.
         </li>
         <li>
           <strong>No Third-Party Analytics or Trackers:</strong> We do not embed third-party
